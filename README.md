@@ -4,6 +4,11 @@ A mobile version of the card game **502** (from https://502-game.vercel.app/), b
 React Native + Expo. You play against 1–5 computer opponents. The rules are the same as the
 original game. The UI and design are my own.
 
+## Group Members
+
+- Shabeeb Asghar - 22I-2574
+- Ali Hassan - 22I-1545
+
 ## Run the app
 
 ```bash
